@@ -1,5 +1,3 @@
-# Parsing Technqiues
-
 ## Recursive Descent Parsing
 
 ##### Simple Parsing Method:
